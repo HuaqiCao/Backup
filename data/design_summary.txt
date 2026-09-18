@@ -1,0 +1,44 @@
+TWO-STAGE VIBRATION ISOLATOR — PRELIMINARY DESIGN SUMMARY
+=========================================================
+
+Stage 1
+-------
+Shield mass                            90.000 kg
+Detector mass                           0.800 kg
+Number of helical springs                   3
+Target uncoupled frequency              1.200 Hz
+Required suspension K1                5161.88 N/m
+Required stiffness per spring         1720.63 N/m
+Static vertical sag                    172.50 mm
+
+Stage 2 — 3 fixed-guided rectangular leaf flexures
+---------------------------------------------------
+Leaf count                                  3
+Leaf length                            80.000 mm
+Leaf width                             15.000 mm
+Leaf thickness                          0.500 mm
+Reference Young's modulus             110.000 GPa
+Stiffness per leaf                     402.83 N/m
+Total suspension K2                   1208.50 N/m
+Uncoupled second-stage frequency        6.186 Hz
+Static detector sag                     6.492 mm
+Static load per leaf                    2.615 N
+Static bending stress                  167.37 MPa
+Extra design travel                     1.000 mm
+Peak bending stress                    193.15 MPa
+Design factor                           2.000
+Minimum required yield strength        386.30 MPa
+Static deflection / leaf span          0.0811
+
+Coupled undamped modes
+----------------------
+Lower mode                              1.200 Hz
+Upper mode                              6.214 Hz
+
+IMPORTANT
+---------
+1. Replace E with the selected, screened material value at the relevant temperature.
+2. Check clamp compliance and actual free span after assembly.
+3. The beam model is linear; if deflection/span is not small, verify with FEA or a load test.
+4. Add measured wire/thermal-link stiffness through parasitic_K1/K2.
+5. The yield-strength requirement is a screening criterion, not a material certification.
